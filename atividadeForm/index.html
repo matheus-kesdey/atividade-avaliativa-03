@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang='pt-BR'>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Formulário de cadastro</title>
+    <link rel='stylesheet' href='css/main.css'>
+</head>
+
+<body>
+    <div>
+        <form action="estudantes.html" method="get">
+            <fieldset>
+                <legend> Dados pessoais</legend>
+                <p>
+                    <label for="nome">*Nome:</label>
+                    <input type="text" name="nome" placeholder="Nome Completo" required>
+                </p>
+            
+               <p>
+                    <label for="cpf">*CPF:</label>
+                    <input type="text" name="cpf" placeholder="000.000.000-00" required>
+               </p>
+
+               <p>
+                <label for="nascimento">*Data de nascimento:</label>
+                <input type="date" name="nascimento" required>
+               </p>
+
+               <p>
+                <label for="foto">*Foto:</label>
+                <input type="file" name="foto" required>
+               </p>
+            </fieldset>
+
+            <fieldset>
+                <legend> Contatos</legend>
+                <p>
+                    <label for="telefone">*Telefone:</label>
+                    <input type="tel" name="telefone" placeholder="(00) 00000-0000" required>
+                </p>
+                <p>
+                    <label for="email">*E-mail</label>
+                    <input type="email" name="email" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend> Logradouro</legend>
+                <p>
+                    <label for="estado">*Estado:</label>
+                    <select name="estado" id="opcoes" required>
+                        <option value="null">Escolha um estado</option>
+                        <option value="AC">Acre</option>
+                        <option value="AL">Alagoas</option>
+                        <option value="AP">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO">Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernambuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+                    </select>
+                </p>
+            
+                <p>
+                    <label for="cidade">*Cidade:</label>
+                    <input type="text" name="cidade" required>
+                </p>
+
+                <p>
+                    <label for="endereco">*Endereço:</label>
+                    <input type="text" name="endereco" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend> Curso</legend>
+
+                <p><label for="curso">Selecione seu curso:</label></p>
+                <div class="options"> 
+                    <label for="curso"><input type="radio" name="curso" value="ads" checked>Analise e Desenvolvimento</label>
+                    <label for="curso"><input type="radio" name="curso" value="bcc">Ciência da Computação</label>
+                    <label for="curso"><input type="radio" name="curso" value="bes">Engenharia de Software</label>
+                    <label for="curso"><input type="radio" name="curso" value="trc">Redes de Computação</label>
+                </div>
+                              
+            </fieldset>
+
+            <fieldset>
+                <legend> Áreas de interesse</legend>
+
+                <div class="options">
+                    <label for="interesse"><input type="checkbox" name="SI">Segurança da informação</label>
+                    <label for="interesse"><input type="checkbox" name="DW">Desenvolvimento Web</label>
+                    <label for="interesse"><input type="checkbox" name="CC">Cloud Computing</label>
+                    <label for="interesse"><input type="checkbox" name="CD">Ciência de dados</label>
+                </div>
+
+            </fieldset>
+
+            <input type="submit" class="submit">
+
+        </form>
+    </div>
+</body>
+
+</html>
